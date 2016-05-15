@@ -21,3 +21,4 @@ To get there, the following steps have been identified.
 1. Allow arbitrary text size in `SetComment()`.
 1. Rename `PDQ_GetThruMax()` to `PDQ_GetThruputMax()` and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
 1. Allow `Report()` to accept file pointer as arg and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
+1. Check for **duplicate names** of PDQ nodes and streams before calling `Solve()`.
