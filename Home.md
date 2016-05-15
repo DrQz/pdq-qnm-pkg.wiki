@@ -5,15 +5,19 @@ The primary goal for this release is to make PDQ acceptable for uploading to CRA
 To get there, the following steps have been identified.
 
 ### High Priority
-1. Migrate from SourceForge to GitHub.
+1. Migrate from SourceForge to **GitHub**.
 1. Change the return type for the following functions from int to void:
     `PDQ_CreateOpen()`, `PDQ_CreateClosed()`, `PDQ_CreateNode()`, and `PDQ_CreateMultiNode()`. Using the returned int as a counter was deprecated in [version 6.1.1](http://www.perfdynamics.com/Tools/PDQcode.html#tth_sEc2).
-1. Convert PDQ-R to [Rcpp interface](http://www.rcpp.org).
+1. Expose `PDQ_Lib.h` functions `GetNodesCount()` and `GetStreamsCount()` and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
+1. Convert PDQ-R to **Rcpp** [interface](http://www.rcpp.org).
 1. Clean out the `examples/` directory and other contributed code directories leaving only examples that actually use the PDQ C library.
-1. Add unit tests for PDQ C library as well as the Perl, Python, and R languages.
-1. Get PDQ interface accepted on CRAN.
+1. Add **unit tests** for PDQ C library as well as the Perl, Python, and R languages.
+1. Get PDQ interface accepted on **CRAN**.
 1. Add the ability to solve multi-server queueing nodes servicing an arbitrary number of workloads.
 
 ### Low Priority
-1. Get interface accepted on CPAN and PyPI.
+1. Get interface accepted on [CPAN](http://www.cpan.org) and [PyPI](https://pypi.python.org/pypi).
 1. Convert to build system with Cmake rather than makefiles.
+1. Allow arbitrary text size in `SetComment()`.
+1. Rename `PDQ_GetThruMax()` to `PDQ_GetThruputMax()` and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
+1. Allow `Report()` to accept file pointer as arg and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
