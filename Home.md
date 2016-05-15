@@ -1,4 +1,4 @@
-# PDQ 7.0.0 Development
+# PDQ 7 Development
 
 The primary goal for this release is to make PDQ acceptable for uploading to CRAN. This is a non-trivial exercise because there is some legacy C code in the PDQ library that needs to be reorganized while, at the same time, keeping it consistent for programmatically porting to other languages besides R—chiefly Perl (for [the book](http://www.perfdynamics.com/iBook/ppa_new.html)) and Python.
 
