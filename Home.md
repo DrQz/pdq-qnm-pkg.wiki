@@ -14,6 +14,7 @@ To get there, the following steps have been identified.
 1. Add **unit tests** for PDQ C library as well as the Perl, Python, and R languages.
 1. Get PDQ interface accepted on **CRAN** [repository](https://cran.r-project.org/web/packages/available_packages_by_name.html).
 1. Add the ability to solve multi-server queueing nodes servicing an arbitrary number of workloads.
+1. Halt execution if queueing network is incomplete per [PDQ 6.2.0 note](http://www.perfdynamics.com/Tools/PDQcode.html#tth_sEc1.3).
 
 ### Low Priority
 1. Get interface accepted on [CPAN](http://www.cpan.org) and [PyPI](https://pypi.python.org/pypi).
