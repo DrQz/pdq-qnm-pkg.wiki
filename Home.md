@@ -22,3 +22,5 @@ To get there, the following steps have been identified.
 1. Rename `PDQ_GetThruMax()` to `PDQ_GetThruputMax()` and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
 1. Allow `Report()` to accept file pointer as arg and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
 1. Check for **duplicate names** of PDQ nodes and streams before calling `Solve()`.
+1. Expose `PDQ_GetComment()` in  `PDQ_Lib.h`?
+1. Get rid of `PDQ_CreateOpen_p()` etc., hangover from Solaris SE toolkit?
