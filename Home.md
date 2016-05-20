@@ -5,7 +5,7 @@ The primary goal for this release is to make PDQ acceptable for uploading to CRA
 To get there, the following steps have been identified.
 
 ### High Priority
-1. Migrate from SourceForge to **GitHub**.
+1. ~~Migrate from SourceForge to **GitHub**.~~
 1. Change the return type for the following functions from int to void:
     `PDQ_CreateOpen()`, `PDQ_CreateClosed()`, `PDQ_CreateNode()`, and `PDQ_CreateMultiNode()`. Using the returned int as a counter was deprecated in [version 6.1.1](http://www.perfdynamics.com/Tools/PDQcode.html#tth_sEc2). *Must be coordinated with SWIG config files*.
 1. Expose `PDQ_Lib.h` functions `GetNodesCount()` and `GetStreamsCount()` and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
@@ -14,13 +14,13 @@ To get there, the following steps have been identified.
 1. Rationalize the [R demo](https://github.com/DrQz/pdq-qnm-pkg/tree/master/R/pdq/demo) models.
 1. Add **unit tests** for PDQ C library as well as Perl, Python, and R languages.
 1. Get PDQ interface accepted on **CRAN** [repository](https://cran.r-project.org/web/packages/available_packages_by_name.html).
-1. Add the ability to solve multi-server queueing nodes servicing an arbitrary number of workloads.
-1. Halt execution if queueing network definition is incomplete per [PDQ 6.2.0 note](http://www.perfdynamics.com/Tools/PDQcode.html#tth_sEc1.3).
+1. ~~Add the ability to solve multi-server queueing nodes servicing an arbitrary number of workloads.~~
+1. ~~Halt execution if queueing network definition is incomplete per [PDQ 6.2.0 note](http://www.perfdynamics.com/Tools/PDQcode.html#tth_sEc1.3).~~
 1. Check for **duplicate names** of PDQ nodes and streams before calling `Solve()`.
 
 ### Low Priority
 1. Get interface accepted on [CPAN](http://www.cpan.org) and [PyPI](https://pypi.python.org/pypi).
-1. Convert to build system with Cmake rather than makefiles.
+1. Convert to build system with **Cmake** rather than makefiles.
 1. Allow arbitrary text length in `SetComment()`.
 1. Rename `PDQ_GetThruMax()` to `PDQ_GetThruputMax()` and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
 1. Allow `Report()` to accept file pointer as arg and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
