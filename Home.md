@@ -29,6 +29,6 @@ To get there, the following steps have been identified.
 1. Expose `PDQ_GetComment()` in  `PDQ_Lib.h` or get rid of it. What is its purpose?
 1. Add PDQ network visualization
     * Parse PDQ code to adjacency matrix (extension of duplicate name detection)
-    * Render dynamically in browser, e.g., [visJS](http://visjs.org/network_examples.html)
+    * Render dynamically in browser, e.g., [vis.js](http://visjs.org/network_examples.html)
     * visJS can import Graphviz code
-    * Use PNG icons as [visJS nodes](http://visjs.org/examples/network/nodeStyles/images.html) (?)
+    * Use PNG icons as [vis.js nodes](http://visjs.org/examples/network/nodeStyles/images.html) (?)
