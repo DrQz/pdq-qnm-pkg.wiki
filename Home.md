@@ -27,3 +27,8 @@ To get there, the following steps have been identified.
 1. Get rid of `PDQ_xxx_p()` prototypes, which are legacy hangovers for the Solaris SE toolkit.
 1. Rename `should_be_class` to `pdq_class`?
 1. Expose `PDQ_GetComment()` in  `PDQ_Lib.h` or get rid of it. What is its purpose?
+1. Add PDQ network visualization
+    * Parse PDQ code to adjacency matrix
+    * Render dynamically in browser, e.g., [visJS](http://visjs.org/network_examples.html)
+    * visJS can import Graphviz code
+    * Use PNG icons as [visJS nodes](http://visjs.org/examples/network/nodeStyles/images.html) (?)
