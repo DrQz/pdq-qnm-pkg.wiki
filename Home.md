@@ -25,6 +25,9 @@ To get there, the following steps have been identified.
 1. Rename `PDQ_GetThruMax()` to `PDQ_GetThruputMax()` and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
 1. Allow `Report()` to accept file pointer as arg and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
 1. Get rid of `PDQ_xxx_p()` prototypes, which are legacy hangovers for the Solaris SE toolkit.
+   * This is trickier than it looks
+   * The `_p` refers to `double`s recast as pointers `*double`
+   * The procedure body uses those pointers rather than doubles
 1. Rename `should_be_class` to `pdq_class`?
 1. Expose `PDQ_GetComment()` in  `PDQ_Lib.h` or get rid of it. What is its purpose?
 1. Add PDQ network **visualization**
