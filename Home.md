@@ -8,7 +8,7 @@ To get there, the following steps have been identified.
 1. ~~Migrate from SourceForge to **GitHub**.~~
 1. ~~Change the return type for the following functions from int to void:
     `PDQ_CreateOpen()`, `PDQ_CreateClosed()`, `PDQ_CreateNode()`, and `PDQ_CreateMultiNode()`. Using the returned int as a counter was deprecated in [version 6.1.1](http://www.perfdynamics.com/Tools/PDQcode.html#tth_sEc2).~~ *Must be coordinated with SWIG config files*.
-1. Expose `PDQ_Lib.h` functions `GetNodesCount()` and `GetStreamsCount()` in other languages besides C, and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html). ~~Check they work in C.~~
+1. Expose `PDQ_Lib.h` functions `GetNodesCount()` and `GetStreamsCount()` in other languages besides C, ~~and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).~~ ~~Check they work in C.~~
 1. Convert PDQ-R to **Rcpp** [interface](http://www.rcpp.org).
 1. Clean out the `examples/` directory and other contributed code directories leaving only examples that actually use the PDQ C library.
 1. Rationalize the [R demo](https://github.com/DrQz/pdq-qnm-pkg/tree/master/R/pdq/demo) models.
