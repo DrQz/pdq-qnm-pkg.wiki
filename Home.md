@@ -16,6 +16,7 @@ To get there, the following steps have been identified.
 1. Get PDQ interface accepted on **CRAN** [repository](https://cran.r-project.org/web/packages/available_packages_by_name.html).
 1. ~~Add the ability to solve multi-server queueing nodes servicing an arbitrary number of workloads.~~
 1. ~~Halt execution if queueing network definition is incomplete per [PDQ 6.2.0 note](http://www.perfdynamics.com/Tools/PDQcode.html#tth_sEc1.3).~~
+1. What is the purpose `GetComment()`? (currently in `PDQ_Lib.h`). Either expose it or remove it.
 1. Check for **duplicate names** of PDQ nodes and streams before calling `Solve()`.
 
 ### Low Priority
@@ -33,7 +34,6 @@ To get there, the following steps have been identified.
    * The `_p` refers to `double`s recast as pointers `*double`
    * The procedure body uses those pointers rather than doubles
 1. Rename `should_be_class` to `pdq_class`?
-1. Expose `PDQ_GetComment()` in  `PDQ_Lib.h` or get rid of it. What is its purpose?
 1. Add PDQ network **visualization**
     * Parse PDQ code to **adjacency matrix** (extension of duplicate name detection)
     * Render PDQ queueing network dynamically in browser, e.g., [vis.js network](http://visjs.org/network_examples.html)
