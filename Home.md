@@ -44,4 +44,4 @@ To get there, the following steps have been identified.
 <!-- -->
     In file included from pdq.cpp:25:  
     ./PDQ_Lib.h:40:24: warning: conversion from string literal to 'char *' is deprecated  [-Wc++11-compat-deprecated-writable-strings]  
-    static char *version = "Version 7.0.0 Build 052116";  
+    static char *version = "Version ...";  
