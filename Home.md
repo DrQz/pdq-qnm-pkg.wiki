@@ -12,13 +12,13 @@ To get there, the following steps have been identified.
 1. ~~Convert PDQ-R to **Rcpp** [interface](http://www.rcpp.org).~~
 1. Clean out the `examples/` directory and other contributed code directories leaving only examples that actually use the PDQ C library.
 1. Rationalize the [R demo](https://github.com/DrQz/pdq-qnm-pkg/tree/master/R/pdq/demo) models.
+1. ~~Fix compiler warning: `./PDQ_Lib.h:40:24: warning: conversion from string literal to 'char *' is deprecated `~~
 1. Add **unit tests** for PDQ C library as well as Perl, Python, and R languages.
 1. Get PDQ interface accepted on **CRAN** [repository](https://cran.r-project.org/web/packages/available_packages_by_name.html).
 1. ~~Add the ability to solve multi-server queueing nodes servicing an arbitrary number of workloads.~~
 1. ~~Halt execution if queueing network definition is incomplete per [PDQ 6.2.0 note](http://www.perfdynamics.com/Tools/PDQcode.html#tth_sEc1.3).~~
 1. What is the purpose `GetComment()`? Currently in [PDQ_Lib.h](https://github.com/DrQz/pdq-qnm-pkg/blob/master/lib/PDQ_Lib.h). Either expose it or remove it.
 1. Check for **duplicate names** of PDQ nodes and streams before calling `Solve()`.
-1. ~~Fix compiler warning: `./PDQ_Lib.h:40:24: warning: conversion from string literal to 'char *' is deprecated `~~
 
 ### Low Priority
 1. Get interface accepted on [CPAN](http://www.cpan.org) and [PyPI](https://pypi.python.org/pypi).
