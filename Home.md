@@ -31,7 +31,6 @@ To get there, the following steps have been identified.
     * `CreateClosed` to `CreateClosedWork`
 1. Allow `Report()` to accept file pointer as arg and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
 1. Get rid of `PDQ_xxx_p()` prototypes, which are legacy hangovers for the Solaris SE toolkit.
-   * This is trickier than it looks
    * The `_p` refers to `double`s recast as pointers `*double`
    * The procedure body uses those pointers rather than doubles
 1. Rename `should_be_class` to `pdq_class`?
