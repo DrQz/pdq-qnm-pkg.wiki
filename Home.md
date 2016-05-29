@@ -23,7 +23,7 @@ To get there, the following steps have been identified.
 ### Low Priority
 1. Get interface accepted on [CPAN](http://www.cpan.org) and [PyPI](https://pypi.python.org/pypi).
 1. Convert to build system with **Cmake** rather than makefiles.
-1. Allow arbitrary text length in `SetComment()`.
+1. ~~Allow arbitrary text length in `SetComment()`.~~
 1. Rename PDQ functions and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html):
     * `GetThruMax` to `GetThruputMax` 
     * ` GetResponse` to ` GetResponseTime`
