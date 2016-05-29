@@ -11,6 +11,7 @@ To get there, the following steps have been identified.
 1. ~~Expose the functions `PDQ_GetNodesCount()` and `PDQ_GetStreamsCount()` (already in `PDQ_Lib.h` since PDQ 5.0) to other languages besides C, ~~and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html). Check they work in C.~~ These functions compensate for the `void`-ing of the `PDQ_Create` functions.
 1. ~~Convert PDQ-R to **Rcpp** [interface](http://www.rcpp.org).~~
 1. ~~Clean out the `examples/` directory and other contributed code directories leaving only examples that actually use the PDQ C library.~~
+1. ~~Update all the Help `.Rd` files.~~
 1. Rationalize the [R demo](https://github.com/DrQz/pdq-qnm-pkg/tree/master/R/pdq/demo) models.
 1. ~~Fix compiler warning: `./PDQ_Lib.h:40:24: warning: conversion from string literal to 'char *' is deprecated `~~
 1. Add **unit tests** for PDQ C library as well as Perl, Python, and R languages.
