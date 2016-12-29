@@ -40,3 +40,4 @@ To get there, the following steps have been identified.
     * Render PDQ queueing network dynamically in browser, e.g., [vis.js network](http://visjs.org/network_examples.html)
     * vis.js can import [Graphviz code](http://visjs.org/docs/network/#importDot)
     * Use PNG icons as [vis.js nodes](http://visjs.org/examples/network/nodeStyles/images.html) (?)
+1. In Perl 5, `use pdq` means the `pdq::` qualifier is not necessary (unlike `require pdq`). This does not seem to work as advertised in PDQ. It may be a SWIG problem. Possibly the same issue exists with PyDQ.
