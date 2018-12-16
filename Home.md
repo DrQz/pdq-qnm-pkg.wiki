@@ -8,8 +8,9 @@ To get there, the following steps have been identified.
 1. ~~Migrate from SourceForge to **GitHub**.~~
 1. ~~Change the return type for the following functions from int to void:
     `PDQ_CreateOpen()`, `PDQ_CreateClosed()`, `PDQ_CreateNode()`, and `PDQ_CreateMultiNode()`. Using the returned int as a counter was deprecated in [version 6.1.1](http://www.perfdynamics.com/Tools/PDQcode.html#tth_sEc2).~~ *Must be coordinated with SWIG config files*.
-1. Add multi-repairman M/M/m/N/N function `CreateMultiClosed()`. VIP since AWS/Tomcat cloud modeling.
-1. Change `CreateMultiNode()` to `CreateMultiOpen()` to be consistent with `CreateMultiClosed()`.
+1. Add multi-repairman M/M/m/N/N function. VIP since AWS/Tomcat cloud modeling. R code is far too slow.
+1. Define the new function function `CreateMultiClosed()`.
+1. Change old `CreateMultiNode()` to new `CreateMultiOpen()` for consistency with `CreateMultiClosed()`.
 1. ~~Expose the functions `PDQ_GetNodesCount()` and `PDQ_GetStreamsCount()` (already in `PDQ_Lib.h` since PDQ 5.0) **to other languages** besides C, and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html). Check they work in C. These functions compensate for the `void`-ing of the `PDQ_Create()` functions.~~
 1. ~~Convert PDQ-R to **Rcpp** [interface](http://www.rcpp.org).~~
 1. ~~Clean out the `examples/` directory and other contributed code directories leaving only examples that actually use the PDQ C library.~~
