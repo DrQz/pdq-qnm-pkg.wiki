@@ -8,7 +8,7 @@ To get there, the following steps have been identified.
 1. ~~Migrate from SourceForge to **GitHub**.~~
 1. ~~Change the return type for the following functions from int to void:
     `PDQ_CreateOpen()`, `PDQ_CreateClosed()`, `PDQ_CreateNode()`, and `PDQ_CreateMultiNode()`. Using the returned int as a counter was deprecated in [version 6.1.1](http://www.perfdynamics.com/Tools/PDQcode.html#tth_sEc2).~~ *Must be coordinated with SWIG config files*.
-1. Add **closed** multi-repairman M/M/m/N/N function to PDQ lib. VIP for **cloud models**, like AWS/Tomcat. The separate working R code is far too slow and not integrated into PDQ lib.
+1. Add **closed** multi-repairman M/M/m/N/N function to PDQ lib. VIP for **cloud models**, like AWS/Tomcat. The separate R code FESC model has been very useful for demonstration purposes but it's far too slow (order of minutes for 100s of requests and servers) and it's not integrated into PDQ.
    1. Define the new function `CreateClosedMultiserver()`.
    1. Change old `CreateMultiNode()` to new `CreateOpenMultiserver()` for consistency.
    1. Change old `CreateClosed()` to new `CreateClosedWorkload()` for consistency.
