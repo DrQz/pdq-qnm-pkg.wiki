@@ -11,6 +11,8 @@ To get there, the following steps have been identified.
 1. Add **closed** multi-repairman M/M/m/N/N function to PDQ lib. VIP for **cloud models**, like AWS/Tomcat. The separate working R code is far too slow and not integrated with the PDQ lib.
 1. Define the new function `CreateClosedMultiserver()`.
 1. Change old `CreateMultiNode()` to new `CreateOpenMultiserver()` for consistency.
+1. Change old `CreateClosed()` to new `CreateClosedWorkload()` for consistency.
+1. Change old `CreateOpen()` to new `CreateOpenWorkload()` for consistency.
 1. ~~Expose the functions `PDQ_GetNodesCount()` and `PDQ_GetStreamsCount()` (already in `PDQ_Lib.h` since PDQ 5.0) **to other languages** besides C, and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html). Check they work in C. These functions compensate for the `void`-ing of the `PDQ_Create()` functions.~~
 1. ~~Convert PDQ-R to **Rcpp** [interface](http://www.rcpp.org).~~
 1. ~~Clean out the `examples/` directory and other contributed code directories leaving only examples that actually use the PDQ C library.~~
