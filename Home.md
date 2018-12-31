@@ -36,8 +36,6 @@ To get there, the following steps have been identified.
 1. Rename PDQ functions and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html):
     * `GetThruMax` to `GetThruputMax` 
     * ` GetResponse` to ` GetResponseTime`
-    * ` CreateOpen` to ` CreateOpenWork`
-    * `CreateClosed` to `CreateClosedWork`
 1. Allow `Report()` to accept file pointer as arg and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
 1. Get rid of `PDQ_xxx_p()` prototypes, which are legacy hangovers for the Solaris SE toolkit.
    * The `_p` refers to `double`s recast as pointers `*double`
