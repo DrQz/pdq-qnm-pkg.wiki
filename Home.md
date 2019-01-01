@@ -33,7 +33,7 @@ To get there, the following steps have been identified.
 1. Convert to build system with **Cmake** rather than makefiles.
 1. ~~Allow longer text in `SetComment()`.~~
 1. ~~What is the purpose of `GetComment()` in [PDQ_Lib.h](https://github.com/DrQz/pdq-qnm-pkg/blob/master/lib/PDQ_Lib.h)? Either expose it or remove it.~~
-1. Rename PDQ functions and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html):
+1. ~~Rename the following PDQ functions and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html):~~
     * ~~`GetThruMax` to `Getlhruputmax`~~ 
     * ~~` GetResponse` to ` GetResponseTime`~~
 1. Allow `Report()` to accept file pointer as arg and update [user manual](http://www.perfdynamics.com/Tools/PDQman.html).
